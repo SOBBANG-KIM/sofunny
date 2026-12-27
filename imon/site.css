@@ -125,11 +125,11 @@ h1{font-size:var(--t-hero);line-height:1.2}
 .trial{background:var(--room);border-radius:2px;padding:24px}
 .trial p{margin-top:8px}
 .cmp{margin-top:48px}
-#plans .fine{margin:0 0 24px;color:var(--ink-soft)}
-#plans table{width:100%;border-collapse:collapse;margin:16px 0 24px;border-top:2px solid var(--ink)}
-#plans th,#plans td{padding:12px 8px;border-bottom:1px solid var(--rule);text-align:center;font-size:var(--t-small);line-height:1.6}
-#plans th:first-child{text-align:left;font-weight:400}#plans td{width:25%}
-#plans .pro{background:var(--room);font-weight:700}
+:is(#plans,#alerts) .fine{margin:0 0 24px;color:var(--ink-soft)}
+:is(#plans,#alerts) table{width:100%;border-collapse:collapse;margin:16px 0 24px;border-top:2px solid var(--ink)}
+:is(#plans,#alerts) th,:is(#plans,#alerts) td{padding:12px 8px;border-bottom:1px solid var(--rule);text-align:center;font-size:var(--t-small);line-height:1.6}
+:is(#plans,#alerts) th:first-child{text-align:left;font-weight:400}:is(#plans,#alerts) td{width:25%}
+:is(#plans,#alerts) .pro{background:var(--room);font-weight:700}
 
 /* 7. 질문 */
 .faq{margin-top:24px;border-top:2px solid var(--ink)}
@@ -162,7 +162,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:6px}
   .shot{width:auto}
   .days{grid-template-columns:1fr 1fr;gap:32px}
   .who div{display:grid;grid-template-columns:10em 1fr;gap:24px}
-  #plans th,#plans td{padding:16px;font-size:var(--t-body)}
+  :is(#plans,#alerts) th,:is(#plans,#alerts) td{padding:16px;font-size:var(--t-body)}
 }
 @media(min-width:960px){
   :root{--t-hero:3.75rem;--t-title:2.5rem;--t-sub:1.5rem;--t-lead:1.25rem;--floor:96px}
@@ -214,3 +214,14 @@ footer a:hover{text-decoration:underline;text-underline-offset:6px}
 .gate .going,.moving .gate .choose{display:none}
 .moving .gate .going{display:block}
 @media(min-width:960px){.gate .marks{max-width:36em}}
+
+/* 수호천사 안내 */
+.intro h1{max-width:14em}
+.intro .btn{margin:24px 0 48px}
+.intro .stores{display:none}
+.sms{background:var(--paper);border:1px solid var(--ink-soft);border-radius:2px;padding:24px;margin:24px 0;max-width:36em}
+.note{background:var(--room);border-radius:2px;padding:24px;margin-top:48px}
+.note p{margin-top:8px;max-width:46em}
+.end .link{margin:0 0 48px}
+.dark .steps li{border-color:var(--light)}.dark .steps h3::before{color:var(--light)}.dark .steps p{color:var(--text-soft)}
+@media(min-width:960px){.intro .btn{display:none}.intro .stores{display:flex}}
