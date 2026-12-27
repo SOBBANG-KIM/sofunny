@@ -2,801 +2,233 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>아임온(iMON) : 원터치 안부 체크온 — 1인가구 안심 서비스 | SoFunny</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>원터치 아임온 | 혼자 사는 사람을 위한 안부 확인 앱</title>
+  <meta name="description" content="하루 한 번 버튼을 누르면 가족·친구에게 안부가 전해지는 1인 가구 안부 확인 앱. 이틀 연속 소식이 없으면 수호천사에게 알려요. 14일 무료 체험, iPhone·Android." />
   <link rel="canonical" href="https://www.sofunny.kr/imon/index.html" />
-  <link rel="icon" href="web_logo.png" type="image/png" />
-  <link rel="apple-touch-icon" href="web_logo.png" />
-  <meta name="description" content="아임온은 1인가구를 위한 원터치 안심 체크온 서비스입니다. 매일 한 번의 간단한 체크온으로 소중한 사람에게 안부를 전하고, 미체크온 시 긴급 알림과 안심택시로 안전을 지켜드립니다. NO 연락 NO 부담, JUST 체크온으로 지금 시작해보세요." />
-  <!-- Open Graph -->
-  <meta property="og:title" content="아임온 : 원터치 안부 체크온 — NO 연락 NO 부담 JUST 체크온" />
-  <meta property="og:description" content="1인가구를 위한 안심 체크온 서비스. 매일 한 번의 체크온으로 소중한 사람에게 안부를 전하세요." />
-  <meta property="og:image" content="https://www.sofunny.kr/imon/web_logo.png" />
-  <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="1024" />
-  <meta property="og:image:alt" content="아임온 로고" />
+  <meta name="theme-color" content="#1B2250" />
+  <link rel="icon" href="icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <meta property="og:title" content="혼자 살아도, 안부는 매일 전해지게" />
+  <meta property="og:description" content="하루 한 번 버튼을 누르면 안부 끝. 이틀 연속 소식이 없으면 수호천사에게 알려요." />
+  <meta property="og:image" content="https://www.sofunny.kr/imon/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="원터치 아임온 체크온 화면" />
   <meta property="og:url" content="https://www.sofunny.kr/imon/index.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="아임온" />
+  <meta property="og:site_name" content="원터치 아임온" />
   <meta property="og:locale" content="ko_KR" />
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="아임온 : 원터치 안부 체크온" />
-  <meta name="twitter:description" content="1인가구를 위한 안심 체크온 서비스." />
-  <meta name="twitter:image" content="https://www.sofunny.kr/imon/web_logo.png" />
-  <meta name="twitter:image:alt" content="아임온 로고" />
-  <!-- Structured Data (JSON-LD) -->
+  <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.sofunny.kr/#organization",
-        "name": "SoFunny",
-        "url": "https://www.sofunny.kr/",
-        "logo": "https://www.sofunny.kr/imon/web_logo.png"
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.sofunny.kr/imon/#website",
-        "url": "https://www.sofunny.kr/imon/index.html",
-        "name": "아임온 : 원터치 안부 체크온",
-        "inLanguage": "ko-KR",
-        "publisher": { "@id": "https://www.sofunny.kr/#organization" }
-      },
-      {
-        "@type": "MobileApplication",
-        "name": "아임온",
-        "alternateName": "iMON",
-        "operatingSystem": "iOS, Android",
-        "applicationCategory": "LifestyleApplication",
-        "description": "1인가구를 위한 원터치 안심 체크온 서비스. 매일 한 번의 체크온으로 소중한 사람에게 안부를 전하고, 미체크온 시 긴급 알림과 안심택시로 안전을 지켜줍니다.",
-        "url": "https://www.sofunny.kr/imon/index.html",
-        "image": "https://www.sofunny.kr/imon/web_logo.png",
-        "inLanguage": "ko-KR",
-        "publisher": { "@id": "https://www.sofunny.kr/#organization" },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "KRW"
-        }
-      }
-    ]
-  }
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://www.sofunny.kr/#organization","name":"SoFunny","url":"https://www.sofunny.kr/","logo":"https://www.sofunny.kr/imon/web_logo.png"},
+    {"@type":"MobileApplication","name":"원터치 아임온","alternateName":["아임온","iMON"],"operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","description":"하루 한 번 버튼을 누르면 가족·친구에게 안부가 전해지는 1인 가구 안부 확인 앱. 이틀 연속 소식이 없으면 수호천사에게 알려요. 14일 무료 체험, iPhone·Android.","url":"https://www.sofunny.kr/imon/index.html","image":"https://www.sofunny.kr/imon/web_logo.png","inLanguage":"ko-KR","publisher":{"@id":"https://www.sofunny.kr/#organization"},"offers":[{"@type":"Offer","name":"무료","price":"0","priceCurrency":"KRW"},{"@type":"Offer","name":"PRO 월간","price":"1000","priceCurrency":"KRW"},{"@type":"Offer","name":"PRO 연간","price":"9600","priceCurrency":"KRW"}]}
+  ]}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <!-- Body: Pretendard / Display: Jua -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      /* 발랄 라이트 — 인디고 퍼플 + 옐로우 */
-      --bg:          #f4f3fb;   /* 라벤더 오프화이트 */
-      --bg-2:        #ffffff;
-      --surface:     #ffffff;
-      --lav:         #efeafd;   /* 라벤더 서페이스 */
-      --card-dark:   #16121e;
-      --indigo:      #5a3ff0;
-      --indigo-dark: #3f28c4;
-      --gold:        #ffc43d;
-      --ink:         #14131a;
-      --muted:       rgba(20, 19, 26, 0.62);
-      --faint:       rgba(20, 19, 26, 0.42);
-      --border:      rgba(20, 19, 26, 0.09);
-      --font:         'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
-      --font-display: 'Jua', 'Pretendard', sans-serif;
-    }
-
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--font);
-      background-color: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-
-    /* ---- decorations ---- */
-    .deco-sparkle { flex: 0 0 auto; display: inline-block; vertical-align: middle; }
-    .arrow-badge {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 1.9em; height: 1.9em; border-radius: 50%;
-      background: var(--gold); color: #14131a;
-      font-size: 0.72em; font-weight: 700; flex: 0 0 auto;
-      line-height: 1;
-    }
-
-    /* ---- pill buttons ---- */
-    .pill {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      background: var(--indigo); color: #fff;
-      padding: 0.55rem 0.6rem 0.55rem 1.35rem;
-      border-radius: 100px; font-weight: 700; font-size: 0.95rem;
-      text-decoration: none; border: none; cursor: pointer;
-      transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
-      box-shadow: 0 10px 24px rgba(90, 63, 240, 0.28);
-    }
-    .pill:hover { background: var(--indigo-dark); transform: translateY(-2px); box-shadow: 0 14px 30px rgba(90,63,240,0.36); }
-    .pill-outline {
-      background: var(--surface); color: var(--ink);
-      border: 1.5px solid var(--border); box-shadow: none;
-    }
-    .pill-outline:hover { background: var(--surface); border-color: var(--indigo); color: var(--indigo); }
-
-    /* ============ NAV ============ */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      background: rgba(244, 243, 251, 0.82);
-      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--border);
-      padding: 0 2rem; height: 64px;
-      display: flex; align-items: center; justify-content: space-between;
-    }
-    .nav-logo { text-decoration: none; display: flex; align-items: center; gap: 0.6rem; }
-    .nav-logo-text { font-family: var(--font-display); font-size: 1.25rem; letter-spacing: 0.02em; color: var(--indigo); }
-    .nav-logo-img { height: 40px; width: 40px; display: block; border-radius: 11px; }
-    .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; font-weight: 600; transition: color 0.2s; }
-    .nav-links a:hover { color: var(--indigo); }
-    .nav-links .pill { color: #fff; }
-    .nav-links .pill:hover { color: #fff; }
-
-    /* ============ SECTION COMMON ============ */
-    section { padding: 6rem 2rem; }
-    .section-inner { max-width: 1100px; margin: 0 auto; }
-    .section-label {
-      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em;
-      text-transform: uppercase; color: var(--indigo); margin-bottom: 0.75rem;
-    }
-    .section-title {
-      font-family: var(--font-display); font-size: clamp(1.9rem, 3.2vw, 2.6rem);
-      font-weight: 400; color: var(--ink); margin-bottom: 1rem;
-      line-height: 1.32; letter-spacing: -0.01em;
-    }
-    .section-desc { font-size: 1rem; color: var(--muted); max-width: 540px; line-height: 1.8; }
-    .hl { color: var(--indigo); }
-
-    /* phone frame (공통) — 흰 테두리로 초록 스크린샷과 라벤더 배경 완충 */
-    .pf {
-      border-radius: 30px; overflow: hidden; position: relative; background: #fff;
-      box-shadow: 0 18px 40px rgba(20,19,26,0.16), 0 0 0 4px #fff;
-    }
-    .pf img { display: block; width: 100%; height: auto; }
-
-    /* ============ HERO ============ */
-    .hero {
-      padding: 8rem 2rem 4.5rem; position: relative; overflow: hidden; text-align: center;
-    }
-    .hero::before {
-      content: ''; position: absolute; top: -180px; right: -120px;
-      width: 560px; height: 560px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(90,63,240,0.10) 0%, transparent 65%); pointer-events: none;
-    }
-    .hero::after {
-      content: ''; position: absolute; bottom: -160px; left: -120px;
-      width: 500px; height: 500px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,196,61,0.14) 0%, transparent 65%); pointer-events: none;
-    }
-    .hero-inner { max-width: 1000px; margin: 0 auto; position: relative; z-index: 1; }
-    .hero-title {
-      font-family: var(--font-display); font-weight: 400;
-      font-size: clamp(2.4rem, 5.2vw, 3.8rem); line-height: 1.22;
-      color: var(--ink); letter-spacing: -0.01em;
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-      gap: 0.5rem 0.7rem;
-    }
-    .inline-arrow {
-      display: inline-flex; align-items: center; justify-content: center;
-      background: var(--gold); color: #14131a; border-radius: 16px;
-      padding: 0 0.5rem; font-size: 0.9em; height: 1.15em;
-    }
-    .hero-sub {
-      font-size: 1.1rem; color: var(--muted); font-weight: 500;
-      margin-top: 1.25rem; line-height: 1.7;
-    }
-    .hero-meta {
-      display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
-      gap: 1.5rem 2.5rem; margin: 2.25rem auto 0; max-width: 720px;
-    }
-    .hero-stat { text-align: left; }
-    .hero-stat-lead { font-size: 0.9rem; color: var(--muted); font-weight: 600; }
-    .hero-stat-big { font-family: var(--font-display); font-size: 1.35rem; color: var(--ink); letter-spacing: -0.01em; }
-    .pill-lg { font-size: 1rem; padding: 0.7rem 0.7rem 0.7rem 1.5rem; }
-
-    /* montage card strip */
-    .hero-strip {
-      display: flex; align-items: center; justify-content: center;
-      margin-top: 3.25rem;
-    }
-    .hero-strip > * + * { margin-left: -26px; }
-    .strip-card {
-      flex: 0 0 auto; border-radius: 28px; overflow: hidden; background: #fff;
-      box-shadow: 0 16px 38px rgba(20,19,26,0.18), 0 0 0 4px #fff;
-    }
-    .strip-card img { display: block; width: 100%; height: auto; }
-    .strip-card.p1 { width: 132px; transform: rotate(-7deg) translateY(16px); z-index: 1; }
-    .strip-card.p2 { width: 162px; transform: rotate(5deg) translateY(30px); z-index: 2; }
-    .strip-card.p4 { width: 162px; transform: rotate(-5deg) translateY(30px); z-index: 2; }
-    .strip-card.p5 { width: 132px; transform: rotate(7deg) translateY(16px); z-index: 1; }
-    .strip-card.dark { box-shadow: 0 16px 38px rgba(20,19,26,0.22), 0 0 0 4px var(--card-dark); }
-
-    /* center interactive card */
-    .strip-card.center {
-      width: 248px; z-index: 5; position: relative; overflow: visible;
-      background: transparent; box-shadow: none;
-    }
-    .hero-phone {
-      position: relative; border-radius: 30px; overflow: hidden; background: #fff;
-      box-shadow: 0 24px 54px rgba(90,63,240,0.24), 0 0 0 4px #fff;
-    }
-    .hero-phone img { display: block; width: 100%; height: auto; }
-    .hero-phone img.swap { position: absolute; inset: 0; opacity: 0; transition: opacity 0.55s ease; }
-    .hero-phone.done img.swap { opacity: 1; }
-    .on-hotspot {
-      position: absolute; left: 50%; top: 33%; transform: translate(-50%, -50%);
-      width: 58%; aspect-ratio: 1 / 1; border-radius: 50%;
-      background: transparent; border: none; cursor: pointer; z-index: 3;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .on-hotspot:focus-visible { outline: 2px solid var(--indigo); outline-offset: 6px; }
-    .center-glow {
-      position: absolute; inset: -8px; border-radius: 38px; pointer-events: none; z-index: -1;
-      animation: centerGlow 3s ease-in-out infinite;
-    }
-    @keyframes centerGlow {
-      0%,100% { box-shadow: 0 0 20px rgba(90,63,240,0.30), 0 0 0 2px rgba(90,63,240,0.45); }
-      50%     { box-shadow: 0 0 36px rgba(90,63,240,0.5), 0 0 0 2px rgba(90,63,240,0.8); }
-    }
-    .tap-hint {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      margin-top: 2.5rem; font-size: 0.88rem; font-weight: 700; color: var(--indigo);
-      background: var(--lav); border: 1px solid rgba(90,63,240,0.18);
-      border-radius: 100px; padding: 0.4rem 1.1rem;
-      animation: hint-bob 1.8s ease-in-out infinite;
-    }
-    @keyframes hint-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-    .tap-hint.done-hint { color: var(--ink); background: #fff; border-color: var(--border); animation: none; }
-
-    /* ============ SCROLL STORY ============ */
-    .story-section { background: var(--bg); position: relative; }
-    .story-intro { max-width: 1100px; margin: 0 auto 2rem; text-align: center; }
-    .story-intro .section-desc { margin: 0 auto; }
-    .story-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-    .story-sticky { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; justify-content: center; }
-    .story-stage {
-      background: var(--lav); border-radius: 40px; padding: 2.5rem; position: relative;
-      box-shadow: 0 24px 50px rgba(90,63,240,0.10);
-    }
-    .story-phone { position: relative; width: 250px; }
-    .story-phone .pf { width: 250px; }
-    .story-phone .pf img { position: absolute; inset: 0; width: 100%; opacity: 0; transition: opacity 0.6s ease; }
-    .story-phone .pf img.first { position: relative; }
-    .story-phone .pf img.active { opacity: 1; }
-
-    .story-beats { display: flex; flex-direction: column; }
-    .story-beat { min-height: 88vh; display: flex; flex-direction: column; justify-content: center; }
-    .story-beat-inner { opacity: 0.3; transform: translateY(12px); transition: opacity 0.45s ease, transform 0.45s ease; }
-    .story-beat.active .story-beat-inner { opacity: 1; transform: translateY(0); }
-    .story-num {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 44px; height: 44px; border-radius: 50%;
-      background: var(--gold); color: #14131a;
-      font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 1rem;
-    }
-    .story-title {
-      font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.3rem);
-      font-weight: 400; color: var(--ink); line-height: 1.32; margin-bottom: 1rem; letter-spacing: -0.01em;
-    }
-    .story-desc { font-size: 1.02rem; color: var(--muted); line-height: 1.85; max-width: 440px; }
-    .beat-phone { display: none; margin-top: 1.75rem; }
-    .beat-phone .pf { width: 210px; }
-
-    /* ============ GARDEN ============ */
-    .garden-section { background: var(--bg-2); }
-    .garden-container { background: var(--lav); border-radius: 36px; padding: 3.5rem; box-shadow: 0 24px 50px rgba(90,63,240,0.08); }
-    .garden-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
-    .garden-visual { display: flex; justify-content: center; }
-    .garden-visual .pf { width: 240px; }
-    .garden-stages { display: flex; gap: 0.55rem; margin-top: 2rem; flex-wrap: wrap; }
-    .garden-stage {
-      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.82rem; color: var(--ink);
-      background: #fff; border: 1px solid var(--border); border-radius: 100px; padding: 0.35rem 0.85rem; font-weight: 600;
-    }
-
-    /* ============ FEATURES (Our Classes 패턴) ============ */
-    .features-section { background: var(--bg); }
-    .round-container {
-      background: var(--surface); border-radius: 40px; padding: 3.5rem;
-      box-shadow: 0 30px 70px rgba(20,19,26,0.08); border: 1px solid var(--border);
-    }
-    .features-head { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.75rem; }
-    .features-head .section-desc { text-align: right; }
-    .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-    .feature-card {
-      position: relative; background: var(--lav); border-radius: 24px; padding: 2rem;
-      transition: transform 0.25s, box-shadow 0.25s;
-    }
-    .feature-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(90,63,240,0.12); }
-    .feature-card.accent { background: var(--indigo); }
-    .feature-card.accent .feature-title { color: #fff; }
-    .feature-card.accent .feature-desc { color: rgba(255,255,255,0.82); }
-    .feature-card.accent .feature-trial-badge { color: #fff; background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.28); }
-    .feature-card .arrow-badge { position: absolute; top: 1.5rem; right: 1.5rem; font-size: 0.9rem; }
-    .feature-title { font-size: 1.1rem; font-weight: 700; color: var(--ink); margin-bottom: 0.5rem; padding-right: 2.5rem; }
-    .feature-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
-    .feature-trial-badge {
-      display: inline-block; margin-top: 1rem; font-size: 0.78rem; font-weight: 600; color: var(--indigo);
-      background: rgba(90,63,240,0.08); border: 1px solid rgba(90,63,240,0.2); border-radius: 100px; padding: 0.25rem 0.8rem;
-    }
-
-    /* ============ HOW ============ */
-    .how-section { background: var(--bg-2); }
-    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3.5rem; }
-    .step-card { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; box-shadow: 0 2px 12px rgba(20,19,26,0.05); transition: all 0.3s; }
-    .step-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(90,63,240,0.1); }
-    .step-number {
-      width: 44px; height: 44px; border-radius: 50%; background: var(--gold); color: #14131a;
-      display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 1.25rem;
-    }
-    .step-title { font-size: 1.08rem; font-weight: 700; color: var(--ink); margin-bottom: 0.6rem; }
-    .step-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.7; }
-
-    /* ============ TARGETS ============ */
-    .targets-section { background: var(--bg); }
-    .targets-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3.5rem; }
-    .target-card { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 2rem; text-align: center; box-shadow: 0 2px 12px rgba(20,19,26,0.05); transition: all 0.3s; }
-    .target-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(90,63,240,0.1); }
-    .target-title { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 0.5rem; }
-    .target-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
-
-    /* ============ MISSION QUOTE ============ */
-    .mission-section { background: var(--bg-2); }
-    .mission-inner { text-align: center; position: relative; }
-    .mission-deco { position: absolute; opacity: 0.9; }
-    .mission-deco.l { top: 2rem; left: 2.5rem; }
-    .mission-deco.r { bottom: 2rem; right: 2.5rem; }
-    .mission-quote {
-      font-family: var(--font-display); font-size: clamp(1.6rem, 3.2vw, 2.4rem);
-      color: var(--ink); line-height: 1.4; max-width: 720px; margin: 0 auto 1.25rem; letter-spacing: -0.01em;
-    }
-    .mission-quote .u { color: var(--indigo); border-bottom: 3px solid var(--gold); padding-bottom: 2px; }
-    .mission-attr { font-size: 0.9rem; color: var(--muted); font-weight: 600; }
-
-    /* ============ CTA ============ */
-    .cta-section { background: var(--bg); text-align: center; }
-    .cta-inner {
-      background: var(--indigo); border-radius: 40px; padding: 4rem 2rem;
-      position: relative; overflow: hidden; box-shadow: 0 30px 70px rgba(90,63,240,0.28);
-    }
-    .cta-inner::after {
-      content: ''; position: absolute; top: -80px; right: -60px; width: 320px; height: 320px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,196,61,0.28) 0%, transparent 65%); pointer-events: none;
-    }
-    .cta-inner .section-label { color: rgba(255,255,255,0.8); position: relative; z-index: 1; }
-    .cta-inner .section-title { color: #fff; max-width: 600px; margin: 0 auto 1rem; position: relative; z-index: 1; }
-    .cta-desc { color: rgba(255,255,255,0.85); margin: 0 auto; max-width: 480px; line-height: 1.8; position: relative; z-index: 1; }
-    .cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2.5rem; position: relative; z-index: 1; }
-    .store-badge {
-      display: inline-flex; align-items: center; gap: 0.7rem; background: #fff; color: var(--ink);
-      padding: 0.85rem 1.6rem; border-radius: 100px; text-decoration: none; font-size: 0.9rem; font-weight: 700; transition: all 0.2s;
-    }
-    .store-badge:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(0,0,0,0.2); }
-    .store-badge-text small { display: block; font-size: 0.7rem; opacity: 0.55; font-weight: 500; }
-
-    /* ============ FOOTER ============ */
-    footer { background: var(--bg-2); color: var(--muted); padding: 3rem 2rem; border-top: 1px solid var(--border); }
-    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
-    .footer-brand { font-family: var(--font-display); font-size: 1.25rem; color: var(--indigo); letter-spacing: 0.02em; }
-    .footer-links { display: flex; gap: 1.5rem; list-style: none; }
-    .footer-links a { color: var(--faint); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
-    .footer-links a:hover { color: var(--indigo); }
-    .footer-copy { font-size: 0.78rem; color: var(--faint); }
-    .footer-copy a { color: var(--faint); text-decoration: none; transition: color 0.2s; }
-    .footer-copy a:hover { color: var(--indigo); }
-
-    /* ============ RESPONSIVE ============ */
-    @media (max-width: 768px) {
-      nav { padding: 0 1.25rem; }
-      .nav-links li:not(:last-child) { display: none; }
-
-      .hero-meta { flex-direction: column; gap: 1.25rem; }
-      .hero-stat { text-align: center; }
-
-      .hero-strip { flex-wrap: wrap; gap: 1rem; }
-      .hero-strip > * + * { margin-left: 0; }
-      /* 모바일: 체크온하기(가운데 인터랙티브) 카드만 노출 */
-      .strip-card.p1, .strip-card.p2, .strip-card.p4, .strip-card.p5 { display: none; }
-      .strip-card.center { width: 230px; }
-
-      .story-grid { grid-template-columns: 1fr; gap: 0; }
-      .story-sticky { display: none; }
-      .story-beat { min-height: auto; padding: 2.75rem 0; text-align: center; }
-      .story-beat-inner { opacity: 1; transform: none; }
-      .story-desc { margin: 0 auto; }
-      .beat-phone { display: flex; justify-content: center; }
-
-      .garden-container, .round-container { padding: 2rem; }
-      .garden-layout { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
-      .garden-stages { justify-content: center; }
-      .garden-container .section-desc { margin: 0 auto; }
-
-      .features-head { flex-direction: column; align-items: flex-start; }
-      .features-head .section-desc { text-align: left; }
-      .features-grid { grid-template-columns: 1fr; }
-
-      .steps-grid, .targets-grid { grid-template-columns: 1fr; }
-
-      .mission-deco { display: none; }
-
-      .footer-inner { flex-direction: column; text-align: center; }
-      .footer-links { justify-content: center; flex-wrap: wrap; gap: 1rem; }
-
-      section { padding: 4rem 1.25rem; }
-    }
-
-    /* ============ FADE IN ============ */
-    @keyframes fadeInUp { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
-    .anim { animation: fadeInUp 0.65s ease both; }
-    .d1 { animation-delay: 0.1s; }
-    .d2 { animation-delay: 0.22s; }
-    .d3 { animation-delay: 0.34s; }
-
-    /* ============ REDUCED MOTION ============ */
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
-      .story-sticky { display: none; }
-      .story-grid { grid-template-columns: 1fr; }
-      .story-beat { min-height: auto; padding: 2.5rem 0; }
-      .story-beat-inner { opacity: 1; transform: none; }
-      .beat-phone { display: flex; justify-content: center; }
-    }
-  </style>
+  <link rel="stylesheet" href="site.css?v=2" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 </head>
 <body>
+  <a class="skip" href="#main">본문으로 바로가기</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="plant" viewBox="0 0 120 100"><path d="M22 78h30l-4 22H26z" fill="#B4552F"/><path d="M37 78V46M37 64c-14 0-18-10-18-18 12 0 18 8 18 18ZM37 58c0-14 8-20 18-20 0 12-6 20-18 20Z" fill="#1F5A4B" stroke="#1F5A4B" stroke-width="3"/></symbol>
+    <symbol id="lamp" viewBox="0 0 120 100"><path d="M78 40h28l-7-24H85zM90 40h4v56h-4zM80 94h24v6H80z" fill="#1F5A4B"/></symbol>
+    <symbol id="cat" viewBox="0 0 120 100"><path d="M44 100c-2-22 4-34 12-40l-2-20 10 7h10l10-7-2 20c10 8 14 22 12 40Z" fill="#17211E"/><path d="M94 96c16 2 18-14 10-20" fill="none" stroke="#17211E" stroke-width="6" stroke-linecap="round"/><path d="M62 56h.1M75 56h.1" stroke="#FFD25E" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="curtain" viewBox="0 0 120 100"><path d="M-40 0h72c0 40-6 70-20 100h-52zM160 0H88c0 40 6 70 20 100h52z" fill="#FF9B7A"/></symbol>
+    <symbol id="wave" viewBox="0 0 120 100"><path d="M34 100c0-22 10-34 26-34s26 12 26 34Z" fill="#1F5A4B"/><path d="M80 78c10-6 14-16 15-30" fill="none" stroke="#1F5A4B" stroke-width="10" stroke-linecap="round"/><circle cx="60" cy="42" r="20" fill="#17211E"/><circle cx="60" cy="46" r="15" fill="#FFF1C9"/><path d="M53 45h.1M67 45h.1" stroke="#17211E" stroke-width="4" stroke-linecap="round"/><path d="M54 52q6 5 12 0" fill="none" stroke="#17211E" stroke-width="2.500" stroke-linecap="round"/></symbol>
+  </svg>
 
-  <!-- NAV -->
-  <nav>
-    <a href="#" class="nav-logo">
-      <img src="web_logo.png" alt="아임온 : 원터치 안부 체크온" class="nav-logo-img" />
-      <span class="nav-logo-text">원터치 아임온</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#story">이야기</a></li>
-      <li><a href="#garden">안심정원</a></li>
-      <li><a href="#features">기능</a></li>
-      <li><a href="#how">사용법</a></li>
-      <li><a href="#download" class="pill">앱 다운로드 <span class="arrow-badge">↗</span></a></li>
-    </ul>
-  </nav>
+  <header class="top dark"><div class="wrap">
+    <a class="brand" href="#main"><img src="icon-192.png" alt="" width="32" height="32" />원터치 아임온</a>
+    <nav aria-label="주요 메뉴"><a href="#how">사용법</a><a href="#features">기능</a><a href="#plans">무료·PRO</a><a href="#faq">자주 묻는 질문</a></nav>
+    <a class="btn" href="store.html">앱 설치</a>
+  </div></header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-inner">
-      <h1 class="hero-title anim">
-        <svg class="deco-sparkle" width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.5 5 4 8.5 9 9-5 .5-8.5 4-9 9-.5-5-4-8.5-9-9 5-.5 8.5-4 9-9Z" fill="#ffc43d"/></svg>
-        혼자여도
-        <span class="inline-arrow" aria-hidden="true">→</span>
-        <span class="hl">혼자가 아니에요</span>
-        <svg class="deco-sparkle" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.5 5 4 8.5 9 9-5 .5-8.5 4-9 9-.5-5-4-8.5-9-9 5-.5 8.5-4 9-9Z" fill="#ffc43d"/></svg>
-      </h1>
-
-      <p class="hero-sub anim d1">소중한 사람과 안부를 주고받아보세요.</p>
-
-      <div class="hero-meta anim d2">
-        <div class="hero-stat">
-          <p class="hero-stat-lead">하루 한 번, 탭 한 번이면</p>
-          <p class="hero-stat-big">체크온 · 로그온 · 안심택시</p>
+  <main id="main" tabindex="-1">
+    <!-- 1. 첫 화면 -->
+    <section class="hero dark"><div class="wrap">
+      <div class="house" id="house">
+        <div class="sky">
+          <span class="moon" aria-hidden="true"></span>
+          <h1>혼자 살아도,<br />안부는 매일<br />전해지게</h1>
+          <p class="lead">하루 한 번 버튼만 누르세요. 이틀 연속 소식이 없으면 내가 정한 가족이나 친구에게 아임온이 알려요.</p>
+          <a class="btn" id="cta" href="store.html">무료로 설치하기</a>
+          <div class="stores">
+            <a href="https://apps.apple.com/kr/app/%EC%9B%90%ED%84%B0%EC%B9%98-%EC%95%84%EC%9E%84%EC%98%A8/id6761676518"><img src="badge-app-store.svg" alt="App Store에서 다운로드 하기" width="169" height="52" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.sofunny.imon"><img src="badge-google-play.png" alt="Google Play에서 다운로드" width="175" height="52" /></a>
+          </div>
+          <p class="fine">체크온은 계속 무료 · 가입하면 PRO 14일 체험</p>
         </div>
-        <a href="#download" class="pill pill-lg">지금 시작하기 <span class="arrow-badge">↗</span></a>
+        <div class="phone-cell"><div class="phone">
+          <img src="v2-hero-ready.webp" alt="체크온 전 앱 화면. 가운데 큰 버튼과 ‘나 괜찮아요’ 문구" width="640" height="794" fetchpriority="high" />
+          <img src="v2-hero-done.webp" alt="" width="640" height="794" />
+          <button type="button" id="tap" aria-pressed="false" aria-label="체크온 체험하기"></button>
+        </div></div>
+        <div class="cell roof wroof t1" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
+        <div class="cell roof wroof t2" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span><svg class="tank" viewBox="0 0 64 48"><path d="M8 4h48v30H8zM12 34h6v14h-6zM46 34h6v14h-6z" fill="currentColor"/></svg></div>
+        <div class="cell roof wroof t3" aria-hidden="true"><span class="win off bar" style="--i:1"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
+        <div class="cell roof c4" aria-hidden="true"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div>
+        <div class="cell s1" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
+        <div class="cell s2" aria-hidden="true"><span class="win off bar" style="--i:2"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
+        <div class="cell s3" aria-hidden="true"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div>
+        <div class="cell s4" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
+        <div class="cell wide wroof b1" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
+        <div class="cell wide wroof b2" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
+        <div class="cell wide wroof b3" aria-hidden="true"><span class="win off bar" style="--i:3"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
+        <div class="cell mine wroof" aria-hidden="true"><span class="win off" style="--i:0"><span class="home">우리 집</span><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#wave"/></svg></span></span></div>
+        <div class="cell narrow" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
+        <div class="cell narrow" aria-hidden="true"><span class="win off bar" style="--i:4"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
+        <div class="cell wide fill" aria-hidden="true"></div><div class="cell wide wroof fill2" aria-hidden="true"></div>
+        <p class="sign" id="msg" role="status">폰의 버튼을 눌러 체크온을 체험해 보세요</p>
       </div>
+    </div></section>
 
-      <div class="hero-strip anim d2">
-        <div class="strip-card p1 far"><img src="screen-record.png" alt="체크온 기록 화면" /></div>
-        <div class="strip-card p2 dark"><img src="screen-taxi.png" alt="안심택시 화면" loading="lazy" /></div>
+    <!-- 2. 사용법 -->
+    <section class="floor" id="how"><div class="wrap">
+      <h2>버튼 한 번이면 오늘 안부 끝</h2>
+      <ol class="steps">
+        <li><h3>전화번호로 가입</h3><p>문자로 받은 인증번호를 입력하고, 매일 체크온할 시각을 정해요.</p></li>
+        <li><h3>수호천사 등록</h3><p>내 안부를 받을 가족이나 친구예요. 무료로 1명, PRO는 3명까지 등록해요.</p></li>
+        <li><h3>매일 한 번 체크온</h3><p>알림이 오면 버튼을 눌러요. 앱을 쓰는 수호천사에게 안부가 전해져요.</p></li>
+      </ol>
+    </div></section>
 
-        <div class="strip-card center">
-          <div class="hero-phone" id="heroPhone">
-            <img src="screen-after.png" alt="체크온 대기 화면 — 나 괜찮아요" fetchpriority="high" />
-            <img src="screen-before.png" alt="체크온 완료 화면 — 오늘도 안심해요" class="swap" />
-            <button class="on-hotspot" id="onBtn" type="button" aria-label="체크온 버튼을 눌러 안부 전하기"></button>
-          </div>
-          <span class="center-glow" aria-hidden="true"></span>
-        </div>
-
-        <div class="strip-card p4 dark"><img src="screen-miss.png" alt="미체크온 긴급 알림 화면" loading="lazy" /></div>
-        <div class="strip-card p5 far"><img src="screen-logon.png" alt="로그온 화면" loading="lazy" /></div>
+    <!-- 3. 소식이 없을 때 -->
+    <section class="floor dark" id="alert"><div class="wrap">
+      <h2>소식이 끊기면 수호천사에게 알려요</h2>
+      <ol class="days">
+        <li><span class="win on" aria-hidden="true"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#wave"/></svg></span></span><div><h3>체크온한 날</h3><p>앱을 쓰는 수호천사에게 안부가 전해져요.</p></div></li>
+        <li><span class="win bar" aria-hidden="true"></span><div><h3>하루 놓침</h3><p>긴급 알림은 가지 않아요.</p></div></li>
+        <li><span class="win bar" aria-hidden="true"></span><div><h3>이틀 연속</h3><p>다음 날 아침 알림을 준비해요. 그 전에 체크온하면 보내지 않아요.</p></div></li>
+        <li><span class="win call" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 6c-8 0-13 6-13 14v9l-4 6h34l-4-6v-9c0-8-5-14-13-14ZM19 39a5 5 0 0 0 10 0Z" fill="currentColor"/></svg></span><div><h3>다음 날 오전 9시</h3><p>수호천사에게 앱 알림을 보내요. PRO와 체험 기간에는 문자도 함께 보내요.</p></div></li>
+      </ol>
+      <div class="talk">
+        <p class="say"><small>수호천사가 받는 알림 예시</small>지민님이 2일째 체크온을 안 했어요. 한번 연락해 보세요.</p>
+        <div><p class="need">무료로 쓴다면 수호천사도 앱을 설치해야 알림을 받을 수 있어요.</p>
+        <a class="link" href="#plans">무료·PRO 차이 보기</a></div>
       </div>
+    </div></section>
 
-      <div style="text-align:center">
-        <span class="tap-hint" id="tapHint">👆 가운데 ON을 눌러 체크온 해보세요</span>
-      </div>
-    </div>
-  </section>
+    <!-- 4. 기능 -->
+    <section class="floor" id="features"><div class="wrap">
+      <h2>집에 가는 길도, 평범한 하루도</h2>
+      <article class="feat">
+        <div class="shot"><img src="v2-home.webp" alt="안심 귀가 시작 화면. 출발 알림, 위치 기록, 도착 확인 순서 안내" width="640" height="1256" loading="lazy" /></div>
+        <div><h3>안심 귀가</h3><p>출발과 도착을 수호천사에게 알리고, 이동하는 동안 위치를 보여줘요. 예정보다 10분 넘게 늦어지면 자동으로 알려요.</p><p class="key">택시·도보·운동 중에 골라 쓸 수 있어요</p></div>
+      </article>
+      <article class="feat flip">
+        <div class="shot"><img src="v2-footprint.webp" alt="발자국 화면. 지금 여기 남기기 버튼과 오늘의 발자국 목록" width="640" height="1256" loading="lazy" /></div>
+        <div><h3>발자국</h3><p>한 줄 남기면 시각과 위치가 함께 저장돼요. ‘나를 기억해줘’를 켜 두면 머문 곳과 이동한 길도 남아요.</p><p class="key">나만 볼 수 있어요</p></div>
+      </article>
+      <article class="feat">
+        <div class="shot"><img src="v2-garden.webp" alt="안심정원 화면. 레벨 62 나무와 연속 체크온 42일 기록" width="640" height="1256" loading="lazy" /></div>
+        <div><h3>안심정원</h3><p>체크온할 때마다 씨앗이 꽃과 나무로 자라요.</p><p class="key">하루 놓쳐도 자란 정원은 그대로예요</p></div>
+      </article>
+    </div></section>
 
-  <!-- SCROLL STORY -->
-  <section class="story-section" id="story">
-    <div class="story-intro">
-      <p class="section-label" style="text-align:center">아임온은 이렇게 지켜줘요</p>
-      <h2 class="section-title">하루 한 번의 체크온이<br />만드는 <span class="hl">안심의 하루</span></h2>
-      <p class="section-desc">스크롤을 내리며 아임온이 나를 지키는 순간들을 따라가 보세요.</p>
-    </div>
+    <!-- 5. 위치 공개 범위 -->
+    <section class="floor room" id="privacy"><div class="wrap">
+      <h2>내 위치는 내가 정한 만큼만 보여요</h2>
+      <dl class="who">
+        <div><dt>체크온</dt><dd>매일 누르는 체크온만으로 수호천사에게 위치를 보여주지 않아요.</dd></div>
+        <div><dt>안심 귀가</dt><dd>내가 시작한 이동만, 내가 고른 수호천사가 볼 수 있어요. 도착한 뒤에도 받은 알림을 누르면 그 이동의 위치를 볼 수 있어요.</dd></div>
+        <div><dt>발자국</dt><dd>나만 볼 수 있어요. ‘나를 기억해줘’는 켜 둔 동안에만 위치를 기록해요.</dd></div>
+      </dl>
+      <a class="link" href="location-terms.html">위치정보 약관 보기</a>
+    </div></section>
 
-    <div class="story-grid">
-      <!-- sticky phone (desktop) -->
-      <div class="story-sticky" aria-hidden="true">
-        <div class="story-stage">
-          <div class="story-phone">
-            <div class="pf">
-              <img src="screen-after.png"  alt="아임온 체크온 대기 화면" class="first active" data-beat="0" />
-              <img src="screen-before.png" alt="아임온 체크온 완료 화면" data-beat="1" loading="lazy" />
-              <img src="screen-miss.png"   alt="아임온 미체크온 긴급 알림 화면" data-beat="2" loading="lazy" />
-              <img src="screen-taxi.png"   alt="아임온 안심택시 화면" data-beat="3" loading="lazy" />
-              <img src="screen-logon.png"  alt="아임온 로그온 화면" data-beat="4" loading="lazy" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- beats -->
-      <div class="story-beats">
-        <div class="story-beat active" data-beat="0">
-          <div class="story-beat-inner">
-            <span class="story-num">01</span>
-            <h3 class="story-title">버튼 하나로<br />&lsquo;나 괜찮아요&rsquo;</h3>
-            <p class="story-desc">정해진 시간, ON 버튼을 한 번 누르면 끝. 수호천사에게 오늘의 안부가 자동으로 전해져요. 연락도, 부담도 없이.</p>
-            <div class="beat-phone"><div class="pf"><img src="screen-after.png" alt="체크온 대기 화면" loading="lazy" /></div></div>
-          </div>
-        </div>
-
-        <div class="story-beat" data-beat="1">
-          <div class="story-beat-inner">
-            <span class="story-num">02</span>
-            <h3 class="story-title">체크온이 끝나면<br />&lsquo;오늘도 안심해요&rsquo;</h3>
-            <p class="story-desc">다음 체크온까지 남은 시간을 한눈에. 연속 체크온 일수가 쌓일수록, 안부는 어느새 하루의 습관이 돼요.</p>
-            <div class="beat-phone"><div class="pf"><img src="screen-before.png" alt="체크온 완료 화면" loading="lazy" /></div></div>
-          </div>
-        </div>
-
-        <div class="story-beat" data-beat="2">
-          <div class="story-beat-inner">
-            <span class="story-num">03</span>
-            <h3 class="story-title">소식이 없으면<br />가족이 먼저 알아요</h3>
-            <p class="story-desc">2일 연속 미체크온이 이어지면 수호천사에게 긴급 SMS와 푸시가 자동으로 발송돼요. 내가 쓰러져도, 가족이 알 수 있게.</p>
-            <div class="beat-phone"><div class="pf"><img src="screen-miss.png" alt="미체크온 긴급 알림 화면" loading="lazy" /></div></div>
-          </div>
-        </div>
-
-        <div class="story-beat" data-beat="3">
-          <div class="story-beat-inner">
-            <span class="story-num">04</span>
-            <h3 class="story-title">밤길 택시도<br />혼자가 아니에요</h3>
-            <p class="story-desc">체크온 화면을 옆으로 드래그하면 안심택시 모드. 탑승부터 도착까지 위치가 5분마다 기록되고, 도착이 늦어지면 수호천사에게 자동 알림이 가요.</p>
-            <div class="beat-phone"><div class="pf"><img src="screen-taxi.png" alt="안심택시 화면" loading="lazy" /></div></div>
-          </div>
-        </div>
-
-        <div class="story-beat" data-beat="4">
-          <div class="story-beat-inner">
-            <span class="story-num">05</span>
-            <h3 class="story-title">2초 영상으로<br />오늘을 남겨요</h3>
-            <p class="story-desc">말 대신 2초. 짧은 로그온 영상 한 편으로 오늘의 나를 전하고, 서로 주고받은 순간들을 타임라인으로 모아봐요.</p>
-            <div class="beat-phone"><div class="pf"><img src="screen-logon.png" alt="로그온 화면" loading="lazy" /></div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GARDEN -->
-  <section class="garden-section" id="garden">
-    <div class="section-inner">
-      <div class="garden-container">
-        <div class="garden-layout">
-          <div class="garden-visual">
-            <div class="pf"><img src="screen-garden.png" alt="안심정원 화면 — 체크온으로 자라는 식물" loading="lazy" /></div>
-          </div>
-          <div class="garden-copy">
-            <p class="section-label">안심정원</p>
-            <h2 class="section-title">체크온이 쌓일수록<br />무럭무럭 <span class="hl">자라는 정원</span></h2>
-            <p class="section-desc">매일의 체크온은 하나의 씨앗이 돼요. 꾸준히 안부를 전할수록 새싹이 나무가 되고, 나비와 연못 같은 정원 장식이 하나씩 열려요. 최대 100레벨까지, 나만의 안심정원을 키워보세요.</p>
-            <p class="section-desc" style="margin-top:1rem;">하루를 놓쳐도 정원은 시들지 않아요. 벌하지 않고, 오직 쌓이기만 하는 성장 &mdash; 체크온이 잔소리가 아니라 나를 돌보는 즐거움이 되도록.</p>
-            <div class="garden-stages">
-              <span class="garden-stage">🌱 새싹</span>
-              <span class="garden-stage">🌿 줄기</span>
-              <span class="garden-stage">🌸 꽃</span>
-              <span class="garden-stage">🌳 나무</span>
-              <span class="garden-stage">🦋 정원 장식 해금</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURES -->
-  <section class="features-section" id="features">
-    <div class="section-inner">
-      <div class="round-container">
-        <div class="features-head">
-          <div>
-            <p class="section-label">주요 기능</p>
-            <h2 class="section-title" style="margin-bottom:0">단순하지만,<br />생각보다 많은 걸 해줘요</h2>
-          </div>
-          <p class="section-desc">한 번의 체크온 뒤에서, 아임온이 조용히 챙기는 것들이에요.</p>
-        </div>
-
-        <div class="features-grid">
-          <div class="feature-card accent">
-            <span class="arrow-badge">↗</span>
-            <h3 class="feature-title">스마트 알림 시스템</h3>
-            <p class="feature-desc">체크온 알림, 미체크온 리마인더, 2일 연속 미체크온 시 수호천사 긴급 SMS까지 빠짐없이 챙겨드려요. 수호천사도 아임온을 설치하면 실시간 앱 푸시로 안부를 주고받을 수 있어요.</p>
-            <div class="feature-trial-badge">긴급상태 SMS 자동 발송 &mdash; plan 이용</div>
-          </div>
-
-          <div class="feature-card">
-            <span class="arrow-badge">↗</span>
-            <h3 class="feature-title">하루 로그온 &middot; 2초 영상</h3>
-            <p class="feature-desc">하루를 2초 영상으로 남겨 수호천사에게 공유하고, 주고받은 순간을 채팅 타임라인으로 모아봐요.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="arrow-badge">↗</span>
-            <h3 class="feature-title">체크온 기록 캘린더</h3>
-            <p class="feature-desc">매일의 체크온 현황을 캘린더로 한눈에. 정시 &middot; 지각 &middot; 미체크를 하트 아이콘으로 직관적으로 표시해요.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="arrow-badge">↗</span>
-            <h3 class="feature-title">안심택시 &middot; 귀갓길 동행</h3>
-            <p class="feature-desc">택시 탑승부터 도착까지 위치를 5분마다 기록하고, 늦어지면 수호천사에게 자동으로 알려요.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section class="how-section" id="how">
-    <div class="section-inner">
-      <p class="section-label">사용법</p>
-      <h2 class="section-title">딱 <span class="hl">3단계</span>면 충분해요</h2>
-      <p class="section-desc">복잡한 설정 없이, 1분이면 첫 체크온을 시작할 수 있어요.</p>
-
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-number">01</div>
-          <h3 class="step-title">앱 설치 &amp; 가입</h3>
-          <p class="step-desc">휴대폰 번호 하나로 간편하게 가입하세요. OTP 인증으로 30초 안에 가입 완료.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-number">02</div>
-          <h3 class="step-title">수호천사 등록</h3>
-          <p class="step-desc">부모님, 친구, 동료를 수호천사로 등록하세요. 수호천사도 아임온을 설치하면 실시간 앱 푸시로, 미체크온 시 자동으로 안부 알림이 전송돼요.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-number">03</div>
-          <h3 class="step-title">매일 체크온</h3>
-          <p class="step-desc">매일 정해진 시간, 버튼 하나만 누르면 끝. 연속 체크온 일수와 신뢰 점수가 쌓입니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TARGETS -->
-  <section class="targets-section" id="targets">
-    <div class="section-inner">
-      <p class="section-label">이런 분들께 추천해요</p>
-      <h2 class="section-title">혼자이지만,<br /><span class="hl">혼자가 아닌 삶</span></h2>
-
-      <div class="targets-grid">
-        <div class="target-card">
-          <h3 class="target-title">1인가구 직장인</h3>
-          <p class="target-desc">집에 혼자 있는 게 가끔 불안하신가요? 매일 체크온 하나로 내가 잘 있다는 걸 알릴 수 있어요.</p>
-        </div>
-        <div class="target-card">
-          <h3 class="target-title">타지 생활 자녀</h3>
-          <p class="target-desc">멀리 사는 부모님이 걱정되시나요? 체크온 완료 알림으로 매일 안부를 대신 전해드려요.</p>
-        </div>
-        <div class="target-card">
-          <h3 class="target-title">고령 1인가구</h3>
-          <p class="target-desc">복잡한 앱 없이 버튼 하나로 안부를 전할 수 있어요. 보호자와 실시간으로 연결돼요.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MISSION QUOTE -->
-  <section class="mission-section">
-    <div class="section-inner">
-      <div class="round-container mission-inner">
-        <svg class="mission-deco l" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.5 5 4 8.5 9 9-5 .5-8.5 4-9 9-.5-5-4-8.5-9-9 5-.5 8.5-4 9-9Z" fill="#ffc43d"/></svg>
-        <p class="mission-quote">혼자 사는 <span class="u">오늘</span>도, 누군가는 당신의 <span class="u">안부</span>를 기다립니다.</p>
-        <p class="mission-attr">원터치 아임온 · SoFunny</p>
-        <svg class="mission-deco r" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.5 5 4 8.5 9 9-5 .5-8.5 4-9 9-.5-5-4-8.5-9-9 5-.5 8.5-4 9-9Z" fill="#5a3ff0"/></svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA / DOWNLOAD -->
-  <section class="cta-section" id="download">
-    <div class="section-inner">
-      <div class="cta-inner">
-        <p class="section-label">지금 시작하기</p>
-        <h2 class="section-title">오늘부터 체크온 해보세요</h2>
-        <p class="cta-desc">부담없이 안부를 전해보세요.</p>
-        <div class="cta-actions">
-          <a href="https://apps.apple.com/kr/app/%EC%9B%90%ED%84%B0%EC%B9%98-%EC%95%84%EC%9E%84%EC%98%A8/id6761676518" class="store-badge" target="_blank" rel="noopener">
-            <div class="store-badge-text">
-              <small>App Store에서</small>
-              다운로드
-            </div>
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.sofunny.imon" class="store-badge" target="_blank" rel="noopener">
-            <div class="store-badge-text">
-              <small>Google Play에서</small>
-              다운로드
-            </div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-brand">원터치 아임온</div>
-      <ul class="footer-links">
-        <li><a href="#story">서비스 소개</a></li>
-        <li><a href="privacy.html">개인정보처리방침</a></li>
-        <li><a href="terms.html">이용약관</a></li>
-        <li><a href="location-terms.html">위치기반서비스 이용약관</a></li>
-        <li><a href="opensource.html">오픈소스 라이선스</a></li>
+    <!-- 6. 무료·PRO -->
+    <section class="floor" id="plans"><div class="wrap">
+      <h2>매일 체크온은 무료예요</h2>
+      <p class="lead soft">긴급 문자, 안심 귀가 지도 같은 기능이 더 필요하면 PRO를 구독하세요. 월 1,000원이에요.</p>
+      <ul class="prices">
+        <li><h3>무료</h3><p class="price">0원</p><p>매일 체크온하고, 수호천사 1명에게 앱 알림으로 안부를 전해요.</p></li>
+        <li><h3>PRO 월간</h3><p class="price">1,000원 <small>/ 월</small></p><p>아래 PRO 기능을 모두 써요. 한 달마다 결제돼요.</p></li>
+        <li><h3>PRO 연간</h3><p class="price">9,600원 <small>/ 년</small></p><p>기능은 월간과 같아요. 한 달에 800원꼴로, 월간보다 20% 저렴해요.</p></li>
       </ul>
-      <p class="footer-copy">&#169; 2026 원터치 아임온. All rights reserved. &nbsp;|&nbsp; <a href="mailto:help@sofunny.kr">help@sofunny.kr</a></p>
-    </div>
-  </footer>
+      <div class="trial"><h3>처음 가입하면 14일 동안 PRO가 무료예요</h3><p>결제 정보를 넣지 않아도 바로 시작돼요. 14일이 지나도 자동으로 결제되지 않고 무료로 바뀌어요.</p></div>
+      <h3 class="cmp">무료와 PRO, 이렇게 달라요</h3>
+      <table>
+        <thead><tr><th scope="col">기능</th><th scope="col">무료</th><th scope="col" class="pro">PRO</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">하루 한 번 체크온</th><td>무료</td><td class="pro">무료</td></tr>
+          <tr><th scope="row">등록할 수 있는 수호천사</th><td>1명</td><td class="pro">3명</td></tr>
+          <tr><th scope="row">이틀 연속 소식이 없을 때</th><td>앱 알림</td><td class="pro">문자 + 앱 알림</td></tr>
+          <tr><th scope="row">체크온을 깜빡했을 때 다시 알림</th><td>1번</td><td class="pro">최대 3번</td></tr>
+          <tr><th scope="row">안심 귀가 알림</th><td>무료</td><td class="pro">무료</td></tr>
+          <tr><th scope="row">안심 귀가 지도 (내 경로, CCTV, 경찰, 소방)</th><td>없음</td><td class="pro">포함</td></tr>
+          <tr><th scope="row">발자국 기록 보기</th><td>어제·오늘</td><td class="pro">전체 기록</td></tr>
+          <tr><th scope="row">여행 모드 (긴급 알림 잠시 멈춤)</th><td>없음</td><td class="pro">포함</td></tr>
+        </tbody>
+      </table>
+      <p class="fine">구독은 앱에서 시작해요. 해지하기 전까지 자동으로 갱신되고, App Store나 Google Play의 구독 관리에서 언제든 해지할 수 있어요.</p>
+      <a class="btn" href="store.html">무료로 설치하기</a>
+    </div></section>
+
+    <!-- 7. 자주 묻는 질문 -->
+    <section class="floor" id="faq"><div class="wrap">
+      <h2>자주 묻는 질문</h2>
+      <div class="faq">
+        <details><summary>수호천사도 앱을 설치해야 하나요?</summary><p>무료로 쓴다면 설치해야 해요. 설치하지 않은 수호천사에게는 문자로만 알릴 수 있고, 긴급 문자는 체험 중이거나 PRO일 때 보내요.</p></details>
+        <details><summary>하루 깜빡하면 바로 알림이 가나요?</summary><p>아니요. 이틀 연속 체크온이 없으면 그다음 날 오전 9시에 알려요.</p></details>
+        <details><summary>119나 경찰에 자동으로 신고되나요?</summary><p>아니요. 등록한 수호천사에게만 알려요. 위급할 때는 119나 112에 직접 신고해 주세요.</p></details>
+        <details><summary>내 위치가 항상 공유되나요?</summary><p>아니요. 내가 시작한 안심 귀가의 위치만, 내가 고른 수호천사에게 보여요.</p></details>
+        <details><summary>체험이 끝나면 어떻게 되나요?</summary><p>자동으로 결제되지 않고 무료로 바뀌어요. 체크온은 계속 쓸 수 있고, 긴급 문자 같은 PRO 기능은 구독하면 이어서 쓸 수 있어요.</p></details>
+        <details><summary>구독은 어떻게 해지하나요?</summary><p>iPhone은 App Store, Android는 Google Play의 구독 관리에서 해지해요. 해지해도 이미 결제한 기간이 끝날 때까지는 PRO를 쓸 수 있어요.</p></details>
+      </div>
+      <a class="link" href="mailto:help@sofunny.kr">메일로 문의하기</a>
+    </div></section>
+
+    <!-- 8. 마지막 설치 -->
+    <section class="floor dark end" id="install"><div class="wrap">
+      <h2>오늘 안부부터 전해볼까요?</h2>
+      <p class="lead soft">iPhone과 Android에서 쓸 수 있어요.</p>
+      <div class="stores">
+            <a href="https://apps.apple.com/kr/app/%EC%9B%90%ED%84%B0%EC%B9%98-%EC%95%84%EC%9E%84%EC%98%A8/id6761676518"><img src="badge-app-store.svg" alt="App Store에서 다운로드 하기" width="169" height="52" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.sofunny.imon"><img src="badge-google-play.png" alt="Google Play에서 다운로드" width="175" height="52" /></a>
+          </div>
+      <div class="row">
+        <div class="cell" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
+        <div class="cell" aria-hidden="true"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div>
+        <div class="cell" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
+        <div class="cell" aria-hidden="true"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#wave"/></svg></span></span></div>
+        <div class="cell wide" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
+        <div class="cell wide" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
+        <div class="cell wide" aria-hidden="true"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer class="dark"><div class="wrap">
+    <ul><li><a href="privacy.html">개인정보처리방침</a></li><li><a href="terms.html">이용약관</a></li><li><a href="location-terms.html">위치기반서비스 이용약관</a></li><li><a href="opensource.html">오픈소스 라이선스</a></li><li><a href="mailto:help@sofunny.kr">help@sofunny.kr</a></li></ul>
+    <p class="soft marks">Apple 로고와 App Store는 Apple Inc.의 상표예요. Google Play 및 Google Play 로고는 Google LLC의 상표예요.</p>
+    <p class="soft">© 2026 원터치 아임온 · SoFunny</p>
+  </div></footer>
+  <div class="dock dark" id="dock"><a class="btn" href="store.html">무료로 설치하기</a></div>
 
   <script>
     (function () {
-      /* ---- Interactive hero: tap ON to toggle 대기 <-> 완료 ---- */
-      var heroPhone = document.getElementById('heroPhone');
-      var onBtn = document.getElementById('onBtn');
-      var tapHint = document.getElementById('tapHint');
-      if (heroPhone && onBtn) {
-        onBtn.addEventListener('click', function () {
-          var done = heroPhone.classList.toggle('done');
-          onBtn.setAttribute('aria-label', done ? '체크온 완료 — 다시 눌러 초기화' : '체크온 버튼을 눌러 안부 전하기');
-          if (tapHint) {
-            tapHint.classList.toggle('done-hint', done);
-            tapHint.textContent = done ? '✅ 오늘도 안심해요 — 다시 눌러보기' : '👆 가운데 ON을 눌러 체크온 해보세요';
-          }
+      var $ = function (id) { return document.getElementById(id); };
+      var house = $('house'), tap = $('tap'), off = house.querySelectorAll('.off');
+      tap.addEventListener('click', function () {
+        var on = house.classList.toggle('lit');
+        tap.setAttribute('aria-pressed', on);
+        off.forEach(function (w) { w.classList.toggle('on', on); });
+        $('msg').textContent = on ? '체크온 완료! 오늘 할 일은 이게 전부예요' : '폰의 버튼을 눌러 체크온을 체험해 보세요';
+      });
+      if ('IntersectionObserver' in window) {
+        var seen = {}, io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { seen[e.target.id] = e.isIntersecting || (e.target.id === 'cta' && e.boundingClientRect.top > 0); });
+          $('dock').classList.toggle('show', !seen.cta && !seen.install);
         });
-      }
-
-      /* ---- Scroll story: activate beat + crossfade phone ---- */
-      var beats = Array.prototype.slice.call(document.querySelectorAll('.story-beat'));
-      var frames = Array.prototype.slice.call(document.querySelectorAll('.story-phone .pf img'));
-      if (beats.length && frames.length && 'IntersectionObserver' in window) {
-        function setActive(idx) {
-          beats.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-beat') === String(idx)); });
-          frames.forEach(function (f) { f.classList.toggle('active', f.getAttribute('data-beat') === String(idx)); });
-        }
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) { if (e.isIntersecting) { setActive(e.target.getAttribute('data-beat')); } });
-        }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
-        beats.forEach(function (b) { io.observe(b); });
+        io.observe($('cta')); io.observe($('install'));
       }
     })();
   </script>
-
 </body>
 </html>

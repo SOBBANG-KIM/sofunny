@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>오픈소스 라이선스 — 아임온 : 원터치 안부 체크온</title>
-  <link rel="icon" href="web_logo.png" type="image/png" />
-  <link rel="apple-touch-icon" href="web_logo.png" />
-  <meta name="theme-color" content="#f4f3fb" />
+  <link rel="icon" href="icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <meta name="theme-color" content="#1B2250" />
   <meta property="og:title" content="오픈소스 라이선스 — 아임온" />
   <meta property="og:description" content="아임온(iMON)에서 사용하는 오픈소스 소프트웨어와 라이선스 정보입니다. 1인가구 안심 체크온 서비스 구현에 활용된 오픈소스 라이브러리 목록과 각 프로젝트의 저작권 표기, 라이선스 종류 및 고지 의무 사항을 투명하게 안내합니다." />
   <meta property="og:image" content="https://www.sofunny.kr/imon/web_logo.png" />
@@ -23,145 +23,27 @@
   <meta name="twitter:image" content="https://www.sofunny.kr/imon/web_logo.png" />
   <meta name="description" content="아임온(iMON)에서 사용하는 오픈소스 소프트웨어와 라이선스 정보입니다. 1인가구 안심 체크온 서비스 구현에 활용된 오픈소스 라이브러리 목록과 각 프로젝트의 저작권 표기, 라이선스 종류 및 고지 의무 사항을 투명하게 안내합니다." />
   <link rel="canonical" href="https://www.sofunny.kr/imon/opensource.html" />
-  <link rel="stylesheet" href="legal.css?v=2" />
-  <style>
-    /* 라이브러리 카드 */
-    .lib-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-card);
-      border-radius: 12px;
-      padding: 1.1rem 1.25rem;
-      margin-bottom: 0.9rem;
-      transition: border-color 0.15s;
-    }
-
-    .lib-card:active {
-      border-color: rgba(90,63,240,0.25);
-    }
-
-    .lib-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 0.4rem;
-    }
-
-    .lib-name {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--text);
-      font-family: var(--mono);
-      letter-spacing: -0.01em;
-    }
-
-    .license-badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.2rem 0.6rem;
-      border-radius: 6px;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .badge-mit    { background: rgba(90,63,240,0.10);  color: #5a3ff0; border: 1px solid rgba(90,63,240,0.28); }
-    .badge-apache { background: rgba(37,99,235,0.10);  color: #2563eb; border: 1px solid rgba(37,99,235,0.28); }
-    .badge-bsd    { background: rgba(124,58,237,0.10); color: #7c3aed; border: 1px solid rgba(124,58,237,0.28); }
-    .badge-isc    { background: rgba(183,121,31,0.12); color: #b7791f; border: 1px solid rgba(183,121,31,0.30); }
-
-    .lib-version {
-      font-size: 0.78rem;
-      color: var(--text-faint);
-      font-family: var(--mono);
-      margin-bottom: 0.35rem;
-    }
-
-    .lib-desc {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-    }
-
-    /* 라이선스 전문 섹션 */
-    .license-section {
-      margin-top: 3rem;
-    }
-
-    .section-label {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--teal);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-    }
-
-    .section-title {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 1.25rem;
-      padding-bottom: 0.6rem;
-      border-bottom: 1px solid var(--border-card);
-    }
-
-    .license-text-block {
-      background: var(--bg-card2);
-      border: 1px solid var(--border-card);
-      border-radius: 10px;
-      padding: 1.1rem 1.25rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .license-text-title {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 0.8rem;
-    }
-
-    .license-text-body {
-      font-size: 0.78rem;
-      font-family: var(--mono);
-      color: var(--text-muted);
-      line-height: 1.7;
-      white-space: pre-wrap;
-      word-break: break-word;
-    }
-
-    .group-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-faint);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      margin: 1.8rem 0 0.7rem;
-    }
-
-    .divider {
-      height: 1px;
-      background: var(--border-card);
-      margin: 2.5rem 0;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="site.css?v=1" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="legal.css?v=3" />
 </head>
 <body>
 
-  <header class="header">
-    <button class="back-btn" onclick="history.back()" aria-label="뒤로가기">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"/>
-      </svg>
+  <a class="skip" href="#main">본문으로 바로가기</a>
+  <header class="top dark"><div class="wrap">
+    <button type="button" class="back-btn" onclick="if(history.length>1){history.back()}else{location.href='index.html'}" aria-label="뒤로가기">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
     </button>
     <span class="header-title">오픈소스 라이선스</span>
-  </header>
+  </div></header>
 
-  <main class="content">
+  <main class="content" id="main" tabindex="-1">
 
-    <div class="doc-title">오픈소스 라이선스</div>
+    <h1 class="doc-title">오픈소스 라이선스</h1>
     <div class="doc-date">아임온 : 원터치 안부 체크온 v1.0.0</div>
 
     <div class="intro">
@@ -564,7 +446,7 @@
     <!-- 라이선스 전문 -->
     <div class="license-section">
       <div class="section-label">License Texts</div>
-      <div class="section-title">라이선스 전문</div>
+      <h2 class="section-title">라이선스 전문</h2>
 
       <!-- MIT -->
       <div class="license-text-block">
@@ -595,7 +477,7 @@ limitations under the License.</div>
     </div>
 
     <div class="divider"></div>
-    <p style="font-size:0.8rem; color:var(--text-faint); text-align:center;">© 2026 SoFunny. All rights reserved.</p>
+    <p style="color:var(--ink-soft); text-align:center;">© 2026 SoFunny. All rights reserved.</p>
 
   </main>
 
