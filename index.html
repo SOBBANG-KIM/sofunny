@@ -303,6 +303,9 @@
     .product p{margin:0; color:var(--muted); font-size: 13px}
     .product .actions{margin-top:auto; display:flex; align-items:center; gap:10px; flex-wrap:wrap}
     .product .actions .badge{position:absolute; right: -7px; top: 2px;left:auto;}
+    .imon-head{display:flex; align-items:center; gap:14px}
+    .imon-head img{flex:none; border-radius:14px}
+    @media (max-width: 560px){ .imon-head{align-items:flex-start} .product .head:has(.imon-head){flex-direction:column} }
     .muted{color:var(--muted)}
 
     .about-box{
@@ -678,10 +681,26 @@
       <div class="section-title">
         <div>
           <h2>제품</h2>
-          <p>여기에 실제 제품 링크/스크린샷을 연결하면 바로 런칭 페이지가 됩니다.</p>
+          <p>매일 쓰는 작은 도구와 앱을 만들어요.</p>
         </div>
       </div>
       <div class="grid">
+        <article class="card product col-12 reveal">
+          <div class="head">
+            <div class="imon-head">
+              <img src="imon/icon-192.png" alt="" width="56" height="56" loading="lazy" />
+              <div>
+                <h3>원터치 아임온</h3>
+                <p>혼자 사는 사람을 위한 안부 확인 앱. 하루 한 번 버튼만 누르면 안부 끝, 이틀 연속 소식이 없으면 가족·친구에게 알려요.</p>
+              </div>
+            </div>
+            <span class="tag mobile">iPhone · Android</span>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="imon/index.html"><span class="dot" aria-hidden="true"></span>원터치 아임온 알아보기</a>
+            <a class="btn" href="imon/store.html">앱 설치</a>
+          </div>
+        </article>
         <article class="card product col-4 reveal">
           <div class="head">
             <div>
@@ -926,11 +945,11 @@
           <div class="muted">© <span id="year"></span> SOBBANG COMPANY. All rights reserved.</div>
         </div>
         <div class="links" aria-label="푸터 링크">
+          <a href="imon/index.html">원터치 아임온</a>
           <a href="#products">제품</a>
           <a href="#capabilities">서비스</a>
           <a href="#about">소개</a>
           <a href="#contact">문의</a>
-          <a href="#" onclick="toast('여기에 Privacy Policy 링크를 연결해 주세요!'); return false;">Privacy</a>
         </div>
       </div>
     </footer>
