@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- 짧은 설치 주소 sofunny.kr/imon/app — store.html 과 내용이 같다. 한쪽을 고치면 함께 고칠 것 -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>원터치 아임온 앱 설치</title>
+  <meta name="description" content="1인가구 안심 체크온 앱 원터치 아임온 — 기기에 맞는 스토어(App Store·Google Play)로 바로 연결해요." />
+  <link rel="canonical" href="https://www.sofunny.kr/imon/app" />
+  <meta property="og:title" content="NO연락 NO부담 JUST 체크온 | 원터치 아임온" />
+  <meta property="og:description" content="하루 한 번 버튼을 누르면 안부 끝. 이틀 연속 소식이 없으면 수호천사에게 전해드려요." />
+  <meta property="og:image" content="https://www.sofunny.kr/imon/og-image.png?v=2" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="원터치 아임온 체크온 화면" />
+  <meta property="og:url" content="https://www.sofunny.kr/imon/app" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="원터치 아임온" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#1B2250" />
+  <link rel="icon" href="icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <!-- 스타일을 기다리지 않고 바로 이동하도록 맨 앞에 둔다 -->
+  <script>
+    (function () {
+      var APPSTORE = "https://apps.apple.com/kr/app/%EC%9B%90%ED%84%B0%EC%B9%98-%EC%95%84%EC%9E%84%EC%98%A8/id6761676518";
+      var PLAYSTORE = "https://play.google.com/store/apps/details?id=com.sofunny.imon";
+
+      var ua = navigator.userAgent || navigator.vendor || "";
+      var isAndroid = /android/i.test(ua);
+      // iPadOS 13+ 는 UA가 Macintosh로 보고되므로 터치 지원 여부로 보완 감지
+      var isIOS = /iphone|ipad|ipod/i.test(ua) ||
+                  (/Macintosh/i.test(ua) && typeof navigator.maxTouchPoints === "number" && navigator.maxTouchPoints > 1);
+
+      var target = isAndroid ? PLAYSTORE : (isIOS ? APPSTORE : null);
+
+      if (target) {
+        // 모바일: 해당 스토어로 자동 이동 (뒤로가기 시 이 페이지가 히스토리에 남지 않도록 replace)
+        document.documentElement.classList.add("moving");
+        window.location.replace(target);
+      }
+      // 데스크톱/감지 실패: 리다이렉트 없이 두 버튼 노출 (기본 상태 유지)
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="site.css?v=1" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+</head>
+<body class="gate dark">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="plant" viewBox="0 0 120 100"><path d="M22 78h30l-4 22H26z" fill="#B4552F"/><path d="M37 78V46M37 64c-14 0-18-10-18-18 12 0 18 8 18 18ZM37 58c0-14 8-20 18-20 0 12-6 20-18 20Z" fill="#1F5A4B" stroke="#1F5A4B" stroke-width="3"/></symbol>
+    <symbol id="lamp" viewBox="0 0 120 100"><path d="M78 40h28l-7-24H85zM90 40h4v56h-4zM80 94h24v6H80z" fill="#1F5A4B"/></symbol>
+    <symbol id="cat" viewBox="0 0 120 100"><path d="M44 100c-2-22 4-34 12-40l-2-20 10 7h10l10-7-2 20c10 8 14 22 12 40Z" fill="#17211E"/><path d="M94 96c16 2 18-14 10-20" fill="none" stroke="#17211E" stroke-width="6" stroke-linecap="round"/><path d="M62 56h.1M75 56h.1" stroke="#FFD25E" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="curtain" viewBox="0 0 120 100"><path d="M-40 0h72c0 40-6 70-20 100h-52zM160 0H88c0 40 6 70 20 100h52z" fill="#FF9B7A"/></symbol>
+    <symbol id="wave" viewBox="0 0 120 100"><path d="M81 82c8-6 12-14 14-25" fill="none" stroke="#1F5A4B" stroke-width="11" stroke-linecap="round"/><circle cx="96" cy="50" r="6.500" fill="#FFF1C9"/><path d="M30 100c0-25 11-41 30-41s30 16 30 41Z" fill="#1F5A4B"/><circle cx="60" cy="46" r="20" fill="#FFF1C9"/><path d="M38 47a22 22 0 0 1 44 0c-4-1-7-5-8-10-8 5-21 5-28 0-1 5-4 9-8 10Z" fill="#17211E"/><path d="M53 48h.1M67 48h.1" stroke="#17211E" stroke-width="4.500" stroke-linecap="round"/><path d="M47.500 54h.1M72.500 54h.1" stroke="#FF9B7A" stroke-width="6" stroke-linecap="round"/><path d="M55 54q5 5 10 0" fill="none" stroke="#17211E" stroke-width="2.500" stroke-linecap="round"/></symbol>
+  </svg>
+  <main><div class="wrap">
+    <img src="icon-192.png" alt="" class="logo" width="72" height="72" />
+    <h1>원터치 아임온</h1>
+    <p class="lead soft choose">아래에서 사용 중인 기기에 맞는 스토어를 골라 앱을 설치하세요.</p>
+    <p class="lead soft going" role="status">스토어로 이동 중이에요…<br />잠시 후에도 열리지 않으면 아래 버튼을 눌러 주세요.</p>
+    <div class="stores">
+            <a href="https://apps.apple.com/kr/app/%EC%9B%90%ED%84%B0%EC%B9%98-%EC%95%84%EC%9E%84%EC%98%A8/id6761676518"><img src="badge-app-store.svg" alt="App Store에서 다운로드 하기" width="169" height="52" /></a>
+            <a href="https://play.google.com/store/apps/details?id=com.sofunny.imon"><img src="badge-google-play.png" alt="Google Play에서 다운로드" width="175" height="52" /></a>
+          </div>
+    <a class="link" href="index.html">아임온 홈페이지 보기</a>
+    <p class="soft marks">Apple 로고와 App Store는 Apple Inc.의 상표예요. Google Play 및 Google Play 로고는 Google LLC의 상표예요.</p>
+  </div></main>
+  <div class="row" aria-hidden="true"><div class="cell"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div><div class="cell"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div><div class="cell"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div><div class="cell"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#wave"/></svg></span></span></div></div>
+</body>
+</html>
