@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="site.css?v=6" />
+  <link rel="stylesheet" href="site.css?v=7" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 </head>
@@ -40,7 +40,7 @@
     <symbol id="lamp" viewBox="0 0 120 100"><path d="M78 40h28l-7-24H85zM90 40h4v56h-4zM80 94h24v6H80z" fill="#1F5A4B"/></symbol>
     <symbol id="cat" viewBox="0 0 120 100"><path d="M44 100c-2-22 4-34 12-40l-2-20 10 7h10l10-7-2 20c10 8 14 22 12 40Z" fill="#17211E"/><path d="M94 96c16 2 18-14 10-20" fill="none" stroke="#17211E" stroke-width="6" stroke-linecap="round"/><path d="M62 56h.1M75 56h.1" stroke="#FFD25E" stroke-width="5" stroke-linecap="round"/></symbol>
     <symbol id="curtain" viewBox="0 0 120 100"><path d="M-40 0h72c0 40-6 70-20 100h-52zM160 0H88c0 40 6 70 20 100h52z" fill="#FF9B7A"/></symbol>
-    <symbol id="wave" viewBox="0 0 120 100"><path d="M34 100c0-22 10-34 26-34s26 12 26 34Z" fill="#1F5A4B"/><path d="M80 78c10-6 14-16 15-30" fill="none" stroke="#1F5A4B" stroke-width="10" stroke-linecap="round"/><circle cx="60" cy="42" r="20" fill="#17211E"/><circle cx="60" cy="46" r="15" fill="#FFF1C9"/><path d="M53 45h.1M67 45h.1" stroke="#17211E" stroke-width="4" stroke-linecap="round"/><path d="M54 52q6 5 12 0" fill="none" stroke="#17211E" stroke-width="2.500" stroke-linecap="round"/></symbol>
+    <symbol id="wave" viewBox="0 0 120 100"><path d="M81 82c8-6 12-14 14-25" fill="none" stroke="#1F5A4B" stroke-width="11" stroke-linecap="round"/><circle cx="96" cy="50" r="6.500" fill="#FFF1C9"/><path d="M30 100c0-25 11-41 30-41s30 16 30 41Z" fill="#1F5A4B"/><circle cx="60" cy="46" r="20" fill="#FFF1C9"/><path d="M38 47a22 22 0 0 1 44 0c-4-1-7-5-8-10-8 5-21 5-28 0-1 5-4 9-8 10Z" fill="#17211E"/><path d="M53 48h.1M67 48h.1" stroke="#17211E" stroke-width="4.500" stroke-linecap="round"/><path d="M47.500 54h.1M72.500 54h.1" stroke="#FF9B7A" stroke-width="6" stroke-linecap="round"/><path d="M55 54q5 5 10 0" fill="none" stroke="#17211E" stroke-width="2.500" stroke-linecap="round"/></symbol>
   </svg>
 
   <header class="top dark"><div class="wrap">
@@ -67,20 +67,21 @@
         <div class="phone-cell"><div class="phone">
           <img src="v2-hero-ready.webp" alt="체크온 전 앱 화면. 가운데 큰 버튼과 ‘나 괜찮아요’ 문구" width="640" height="794" fetchpriority="high" />
           <img src="v2-hero-done.webp" alt="" width="640" height="794" />
+          <span class="beat" aria-hidden="true"></span>
           <button type="button" id="tap" aria-pressed="false" aria-label="체크온 체험하기"></button>
         </div></div>
         <div class="cell roof wroof t1" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
         <div class="cell roof wroof t2" aria-hidden="true"><span class="win off bar" style="--i:1"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span><svg class="tank" viewBox="0 0 64 48"><path d="M8 4h48v30H8zM12 34h6v14h-6zM46 34h6v14h-6z" fill="currentColor"/></svg></div>
-        <div class="cell roof wroof t3" aria-hidden="true"><span class="win off bar" style="--i:2"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
+        <div class="cell roof wroof t3" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
         <div class="cell roof c4" aria-hidden="true"><span class="win off" style="--i:3"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div>
         <div class="cell s1" aria-hidden="true"><span class="win off bar" style="--i:4"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
         <div class="cell s2" aria-hidden="true"><span class="win off bar" style="--i:5"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
         <div class="cell s3" aria-hidden="true"><span class="win on"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#cat"/></svg></span></span></div>
         <div class="cell s4" aria-hidden="true"><span class="win off bar" style="--i:6"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
         <div class="cell wide wroof b1" aria-hidden="true"><span class="win off bar" style="--i:7"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
-        <div class="cell wide wroof b2" aria-hidden="true"><span class="win off bar" style="--i:8"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
+        <div class="cell wide wroof b2" aria-hidden="true"><span class="win on bar"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#plant"/></svg></span></span></div>
         <div class="cell wide wroof b3" aria-hidden="true"><span class="win off bar" style="--i:9"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
-        <div class="cell mine wroof" aria-hidden="true"><span class="win off" style="--i:0"><span class="home">우리 집</span><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#wave"/></svg></span></span></div>
+        <div class="cell mine wroof" aria-hidden="true"><span class="win off" style="--i:0"><span class="home">우리 집</span><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#wave"/></svg></span><span class="say-on">I’m ON</span></span></div>
         <div class="cell narrow" aria-hidden="true"><span class="win off bar" style="--i:10"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet"><use href="#lamp"/></svg></span></span></div>
         <div class="cell narrow" aria-hidden="true"><span class="win off bar" style="--i:11"><span class="glow"><svg viewBox="0 0 120 100" preserveAspectRatio="none"><use href="#curtain"/></svg></span></span></div>
         <div class="cell wide fill" aria-hidden="true"></div><div class="cell wide wroof fill2" aria-hidden="true"></div>

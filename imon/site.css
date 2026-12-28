@@ -2,7 +2,7 @@
 :root{
   --night:#1B2250;--deep:#141938;--wall:#34407F;--slab:#2A336B;--frame:#7C88CC;
   --light:#FFD25E;--light-up:#FFE08F;--coral:#FF9B7A;
-  --room:#FFF6DC;--paper:#FFF;--ink:#17211E;--ink-soft:#4C5A55;--green:#0B7358;--rule:#D5DFDA;
+  --pulse:#1DFFC4;--room:#FFF6DC;--paper:#FFF;--ink:#17211E;--ink-soft:#4C5A55;--green:#0B7358;--rule:#D5DFDA;
   --text:#F6F4FF;--text-soft:#C9CDEE;--phone:#18191B;
   --t-hero:2.5rem;--t-title:1.75rem;--t-sub:1.25rem;--t-lead:1.125rem;--t-body:1.0625rem;--t-small:.9375rem;
   --side:16px;--floor:64px;
@@ -77,16 +77,31 @@ h1{font-size:var(--t-hero);line-height:1.2}
 .tank{position:absolute;left:50%;bottom:100%;width:64px;color:var(--wall)}
 .mine{grid-column:span 2}
 .home{position:absolute;inset:0;display:grid;place-items:center;font:400 var(--t-body)/1.4 var(--display)}
+.mine .glow svg{left:28px}
+.say-on{position:absolute;z-index:1;right:calc(50% + 4px);top:14px;padding:4px 10px;border-radius:8px;background:var(--paper);color:var(--ink);font:400 var(--t-body)/1.4 var(--display);white-space:nowrap;opacity:0;transform-origin:100% 60%}
+.say-on::after{content:'';position:absolute;left:100%;top:50%;margin:-5px 0 0 -1px;border:solid transparent;border-width:5px 0 5px 8px;border-left-color:var(--paper)}
+.lit .say-on{opacity:1}
 .phone-cell{grid-column:2/4;grid-row:3/5;background:var(--wall);display:grid;place-items:center;padding:4px 0}
 .phone{position:relative;width:100%;max-width:300px;border:6px solid var(--phone);border-radius:28px;overflow:hidden;background:var(--phone);box-shadow:0 0 0 2px var(--frame)}
 .phone img+img{position:absolute;inset:0;opacity:0}
 .house.lit .phone img+img{opacity:1}
+/* 앱 화면 속 ON 로고 자리만 같은 이미지로 겹쳐 키운다 */
+.beat{display:none;position:absolute;left:28%;top:46.7%;width:44%;aspect-ratio:1;margin-top:-22%;border-radius:50%;background:url(v2-hero-ready.webp) 50% 44.9%/227.27% auto no-repeat;-webkit-mask:radial-gradient(closest-side,#000 80%,transparent);mask:radial-gradient(closest-side,#000 80%,transparent);pointer-events:none}
 .phone button{position:absolute;left:50%;top:46.7%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;border-radius:50%;background:none;cursor:pointer;touch-action:manipulation}
 .phone button:focus-visible{outline-offset:-2px}
 .sign{grid-column:1/-1;background:var(--slab);padding:12px 16px;font-weight:700;line-height:1.6}
 @media(prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
   .lit .glow{transition:opacity .3s ease-out;transition-delay:calc(var(--i,0)*90ms)}
+  .lit .say-on{animation:pop .35s ease-out .25s backwards}
+  .phone button::before,.phone button::after{content:'';position:absolute;inset:0;border:2px solid var(--pulse);border-radius:50%;opacity:0;pointer-events:none;animation:pulse 2.4s ease-out infinite}
+  .phone button::after{animation-delay:1.2s}
+  .beat{display:block;animation:beat 1.2s ease-in-out infinite}.lit .beat{display:none}
+  .lit .phone button::before,.lit .phone button::after{animation:none}
+}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}
+@keyframes beat{0%,70%,100%{transform:none}25%{transform:scale(1.09)}}
+@keyframes pulse{0%{opacity:.7;transform:scale(.92)}100%{opacity:0;transform:scale(1.14)}
 }
 
 /* 2. 사용법 */
@@ -153,7 +168,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:6px}
 .dock.show{visibility:visible}
 .dock .btn{width:100%}
 
-@media(max-width:359px){:root{--t-hero:2.125rem}.stores{gap:12px}.stores img{height:44px}}
+@media(max-width:359px){.say-on{right:calc(50% + 9px);padding:4px 6px;font-size:.875rem}.mine .glow svg{left:22px}:root{--t-hero:2.125rem}.stores{gap:12px}.stores img{height:44px}}
 @media(min-width:600px){
   :root{--side:32px}
   .sky .btn{width:auto;min-width:280px}
@@ -175,6 +190,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:6px}
   .moon{right:0;top:0;width:64px;height:64px}
   .sky h1{font-size:clamp(2.75rem,4.7vw,var(--t-hero))}
   .wide{display:block}.narrow{display:none}
+  .mine .glow svg{left:0}.say-on{right:calc(50% + 34px);top:20px}
   .cell.roof:not(.wroof){box-shadow:none;padding-top:16px}
   .cell.wroof{box-shadow:inset 0 8px 0 var(--slab);padding-top:32px}
   .house .win{height:clamp(6rem,13vh,7.5rem)}
